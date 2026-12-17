@@ -206,18 +206,81 @@ section {
 }
 
 .contact .form-placeholder {
-	border: 2px dashed var(--highlight);
-	background: var(--surface);
-	padding: 2.75rem 1.5rem;
-	text-align: center;
-	color: var(--text-muted);
-	font-family: "Share Tech Mono", monospace;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
+	border: 2px solid var(--accent);
+	background:
+		linear-gradient(180deg, rgba(249, 240, 2, 0.07), transparent 45%),
+		var(--surface);
+	padding: 2rem 1.5rem;
 }
 
-.form-placeholder p {
-	margin: 0;
+.booth-note {
+	background: #050507;
+	border: 1px solid var(--border);
+	border-left: 4px solid var(--accent);
+	padding: 1.5rem 1.25rem;
+	margin: 0 0 1.75rem;
+	font-family: "Share Tech Mono", monospace;
+	font-size: 1rem;
+	line-height: 1.7;
+	color: #ffd23f;
+	text-shadow: 0 0 6px rgba(255, 210, 63, 0.35);
+	letter-spacing: 0.03em;
+}
+
+.booth-note p {
+	margin: 0 0 1rem;
+}
+
+.booth-note p:last-child {
+	margin-bottom: 0;
+}
+
+.booth-note p:last-child::after {
+	content: "▌";
+	margin-left: 0.35em;
+}
+
+.rec-line {
+	color: var(--highlight);
+	text-transform: uppercase;
+	letter-spacing: 0.25em;
+	text-shadow: none;
+}
+
+.rec-dot {
+	display: inline-block;
+	width: 0.6em;
+	height: 0.6em;
+	border-radius: 50%;
+	background: var(--highlight);
+	margin-right: 0.6em;
+	vertical-align: baseline;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+
+	.rec-dot {
+		animation: rec-pulse 1.4s steps(2, start) infinite;
+	}
+
+	.booth-note p:last-child::after {
+		animation: cursor-blink 1.1s steps(2, start) infinite;
+	}
+}
+
+@keyframes rec-pulse {
+	50% {
+		opacity: 0;
+	}
+}
+
+@keyframes cursor-blink {
+	50% {
+		opacity: 0;
+	}
 }
 
 footer {

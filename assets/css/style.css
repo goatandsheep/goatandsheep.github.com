@@ -213,9 +213,35 @@ section {
 	padding: 2rem 1.5rem;
 }
 
+.contact h2 {
+	font-family: "Share Tech Mono", monospace;
+	letter-spacing: 0.25em;
+	text-shadow: 0 0 8px rgba(255, 42, 109, 0.5);
+}
+
+.rec-dot {
+	display: inline-block;
+	width: 0.65em;
+	height: 0.65em;
+	border-radius: 50%;
+	background: var(--highlight);
+	margin-right: 0.6em;
+	vertical-align: baseline;
+}
+
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;
+	}
+
+	.rec-dot {
+		animation: rec-pulse 1.4s steps(2, start) infinite;
+	}
+}
+
+@keyframes rec-pulse {
+	50% {
+		opacity: 0;
 	}
 }
 
@@ -236,10 +262,4 @@ footer ul {
 
 footer a {
 	text-decoration: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-	html {
-		scroll-behavior: smooth;
-	}
 }

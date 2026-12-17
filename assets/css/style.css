@@ -213,12 +213,6 @@ section {
 	padding: 2rem 1.5rem;
 }
 
-.contact h2 {
-	font-family: "Share Tech Mono", monospace;
-	letter-spacing: 0.25em;
-	text-shadow: 0 0 8px rgba(255, 42, 109, 0.5);
-}
-
 .rec-dot {
 	display: inline-block;
 	width: 0.65em;

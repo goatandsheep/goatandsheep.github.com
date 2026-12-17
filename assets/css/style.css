@@ -205,6 +205,18 @@ section {
 	margin: 0 0 1rem;
 }
 
+.race-photo {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.race-photo img {
+	max-width: 100%;
+	height: auto;
+	border: 1px solid var(--border);
+}
+
 .contact .form-placeholder {
 	border: 2px solid var(--accent);
 	background:
